@@ -1,0 +1,49 @@
+{
+  "safe_commands": [
+    "ls",
+    "pwd",
+    "ps",
+    "df",
+    "du",
+    "whoami",
+    "date",
+    "uname",
+    "lsb_release",
+    "which",
+    "find",
+    "grep",
+    "cat",
+    "wc",
+    "echo",
+    "head",
+    "tail",
+    "file",
+    "stat",
+    "printenv"
+  ],
+  "approval_required": [
+    "firefox",
+    "xdg-open",
+    "open",
+    "rm",
+    "mv",
+    "cp",
+    "chmod",
+    "apt",
+    "brew",
+    "pip",
+    "npm",
+    "git",
+    "docker"
+  ],
+  "blocked": [
+    "sudo",
+    "reboot",
+    "shutdown",
+    "halt",
+    "poweroff",
+    "rm -rf /",
+    "dd",
+    "mkfs"
+  ]
+}
